@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Client/Client.vcxproj" Id="2fc7792e-5d87-42dc-877d-40f753832c8f" />
+  <Project Path="Homework5_C++/Homework5_C++.vcxproj" Id="306e4994-81c1-4cbb-85a3-074829299418" />
+</Solution>
